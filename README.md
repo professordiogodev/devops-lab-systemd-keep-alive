@@ -411,7 +411,7 @@ With the first six plus all nine, the score in our test was **5.1**. Keep the ne
 
 ## Verify
 
-<p align="center"><img src="assets/gifs/verify.gif?v=a026d70b" width="640" alt="Terminal recording: verify.sh ending with ALL CHECKS PASSED"></p>
+<p align="center"><img src="assets/gifs/verify.gif?v=386da37e" width="640" alt="Terminal recording: verify.sh ending with ALL CHECKS PASSED"></p>
 
 ```bash
 sudo ./verify.sh
